@@ -46,11 +46,13 @@ each other by default without any extra configuration.
 ## Screenshots
 
 ### 1. Create Virtual Network - Basic Configuration
-<img width="959" height="535" alt="Screenshot 2026-05-19 165416" src="https://github.com/user-attachments/assets/52e5dfb5-ddd8-4709-8b54-fd91b0c36276" />
+
+<img width="953" height="536" alt="Screenshot 2026-05-19 165317" src="https://github.com/user-attachments/assets/0e9d83b8-261c-408e-b7d6-b1aca722353b" />
 
 
 ### 2. VNet Deployment Complete
-<img width="953" height="536" alt="Screenshot 2026-05-19 165317" src="https://github.com/user-attachments/assets/0e9d83b8-261c-408e-b7d6-b1aca722353b" />
+
+<img width="959" height="535" alt="Screenshot 2026-05-19 165416" src="https://github.com/user-attachments/assets/52e5dfb5-ddd8-4709-8b54-fd91b0c36276" />
 
 
 ## Key Concepts Learned
